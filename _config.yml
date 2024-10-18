@@ -106,10 +106,15 @@ deploy:
   branch: main
 
 feed:
+  enable: true
   type: atom
   path: atom.xml
   limit: 20
-  content: true
-  owner:
-    name: maojianhui
-    email: maojianhui2006@gmail.com
+  hub:
+  content:
+  content_limit: 140
+  content_limit_delim: ' '
+  order_by: -date
+  icon: icon.png
+  autodiscovery: true
+  template:
